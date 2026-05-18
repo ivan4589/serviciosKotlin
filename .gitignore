@@ -1,0 +1,39 @@
+# Archivos de Gradle
+.gradle/
+build/
+/*/build/
+
+# Archivos de configuración local
+local.properties
+
+# Archivos de Android Studio / IntelliJ IDEA
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+*.iml
+.idea/shelf/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de compilación y temporales
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.bundle
+
+# Archivos de firma (Keystores)
+*.jks
+*.keystore
+*.google_play_track
+
+# Log files
+*.log
+
+# Otros
+.navigation/
